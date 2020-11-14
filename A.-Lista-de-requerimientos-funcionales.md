@@ -27,7 +27,7 @@ La siguiente es una enumeración de requerimientos funcionales realizada con un 
    * Certificados tributarios
    * Información exógena DIAN
    * Conciliación fiscal
-   * Libros oficiales de contabilidad
+   * Libros de contabilidad (oficiales y auxiliares)
    * XBRL
 
 ## Nómina:
