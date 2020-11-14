@@ -20,8 +20,8 @@ La siguiente es una enumeración de requerimientos funcionales realizada con un 
 
 ## Contabilidad e impuestos:
 
+   * [A1. Facturación electrónica](https://github.com/odooloco/l10n-colombia/wiki/Facturaci%C3%B3n-Electr%C3%B3nica)
    * Estados financieros
-   * [Facturación electrónica](https://github.com/odooloco/l10n-colombia/wiki/Facturaci%C3%B3n-Electr%C3%B3nica)
    * Retenciones en la fuente y autorretenciones (Renta - ICA)
    * Declaraciones de impuestos
    * Certificados tributarios
