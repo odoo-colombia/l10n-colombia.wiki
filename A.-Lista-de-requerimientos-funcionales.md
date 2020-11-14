@@ -13,3 +13,32 @@ Elaborar una lista de requerimientos funcionales puede servir para:
 7. Establecer prioridades y metas en el proceso de localización.
 8. Identificar de manera anticipada el impacto que podrían tener los cambios a realizar en alguno de los módulos de Odoo sobre los demás.
 9. Comunicar de forma clara a los nuevos miembros el trabajo realizado y por realizar.
+
+# Adopción de los objetivos de la organización OCA - Odoo Community Association
+
+Odoo LoCo adopta como propios los objetivos de la organización OCA - Odoo Community Association y aspira en algún momento ser reconocada por esta organización como la comunidad local de referencia para Colombia.
+
+Para saber más acerca de OCA visitar su sitio web oficial: [https://odoo-community.org/](https://odoo-community.org/)
+
+OCA, es una organización sin fines de lucro cuya misión es promover el uso generalizado de Odoo y apoyar el desarrollo colaborativo de las características de Odoo.
+
+Los objetivos de OCA son:
+
+*    Help and promote the collaborative software development of Odoo
+*    Encourage the development of Odoo and its features while coordinating and organizing the collaborative work on the software
+*    Assist the community while defending its interests and the sustainability of its developments
+*    Promote the use of the Odoo solution
+*    Facilitate synergies, collaborations, and fund raising efforts
+*    Actively collaborate on the definition of the roadmaps of new versions of the tool and their implementation
+
+Para ser consistentes con esta línea de trabajo la comunidad Odoo LoCo evaluará la existencia de módulos OCA que satsfagan parcial o totalmente requerimientos funcionales identificados para Colombia y promoverá su uso.  
+
+Así mismo, el desarrollo de módulos seguirá las orientaciones de OCA: 
+* [OCA Guidelines](https://github.com/OCA/odoo-community.org/blob/master/website/Contribution/CONTRIBUTING.rst)
+* [OCA Maturity Levels and Development Status Policy](https://github.com/OCA/odoo-community.org/blob/master/website/Contribution/oca_module_lifecycle_development_status.rst)
+* [OCA Module Lifecycle - Maintainer Role Policy](https://github.com/OCA/odoo-community.org/blob/master/website/Contribution/oca_module_lifecycle_maintainer_role.rst)
+* [OCA Repository Policy](https://github.com/OCA/odoo-community.org/blob/master/website/Contribution/oca_repository_policy.rst)
+
+Como regla general, antes de iniciar el desarrollo de un módulo de localización de odoo para Colombia se debe explorar la tienda de aplicaciones de OCA para identificar módulos existentes que podrían cubrir parcial o totalmente la funcionalidad requerida.
+
+
