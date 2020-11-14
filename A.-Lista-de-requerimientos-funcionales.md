@@ -39,7 +39,7 @@ Así mismo, el desarrollo de módulos seguirá las orientaciones de OCA:
 * [OCA Module Lifecycle - Maintainer Role Policy](https://github.com/OCA/odoo-community.org/blob/master/website/Contribution/oca_module_lifecycle_maintainer_role.rst)
 * [OCA Repository Policy](https://github.com/OCA/odoo-community.org/blob/master/website/Contribution/oca_repository_policy.rst)
 
-Como regla general, antes de iniciar el desarrollo de un módulo de localización de odoo para Colombia se debe explorar la tienda de aplicaciones de OCA para identificar módulos existentes que podrían cubrir parcial o totalmente la funcionalidad requerida.
+Como regla general, antes de iniciar el desarrollo de un módulo de localización de odoo para Colombia se debe explorar la tienda de aplicaciones de OCA para identificar módulos existentes que podrían cubrir parcial o totalmente la funcionalidad requerida: [OCA apps](https://odoo-community.org/shop)
 
 # Lista de requerimientos funcionales:
 
