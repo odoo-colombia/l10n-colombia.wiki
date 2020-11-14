@@ -43,8 +43,22 @@ Como regla general, antes de iniciar el desarrollo de un módulo de localizació
 
 # Lista de requerimientos funcionales:
 
+La siguiente es una enumeración de requerimientos funcionales realizada con un enfoque global.  La especificación detallada de cada requerimiento se documentará en páginas independientes a las cuales se podrá acceder desde el enlace de cada requerimiento, una vez se encuentre disponible.
+
 ## Contabilidad e impuestos:
 
+   * Estados financieros
+   * Facturación electrónica
+   * Retenciones en la fuente y autorretenciones (Renta - ICA)
+   * Declaraciones de impuestos
+   * Certificados tributarios
+   * Información exógena DIAN
+   * Conciliación fiscal
+   * Libros oficiales de contabilidad
+   * XBRL
 
 ## Nómina:
 
+   * ​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​Planilla Integrada de Liquidación de Aportes - PILA
+   * Certificado de ingresos y retenciones - Formulario 220
+   * Reglas salariales de uso común
