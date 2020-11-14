@@ -41,4 +41,10 @@ Así mismo, el desarrollo de módulos seguirá las orientaciones de OCA:
 
 Como regla general, antes de iniciar el desarrollo de un módulo de localización de odoo para Colombia se debe explorar la tienda de aplicaciones de OCA para identificar módulos existentes que podrían cubrir parcial o totalmente la funcionalidad requerida.
 
+# Lista de requerimientos funcionales:
+
+## Contabilidad e impuestos:
+
+
+## Nómina:
 
