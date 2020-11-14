@@ -40,6 +40,14 @@ La siguiente es una enumeración de requerimientos funcionales realizada con un 
 
    *
 
+## Inventario:
+
+   *
+
+## Fabricación:
+
+  *
+
 # Adopción de los objetivos de la organización OCA - Odoo Community Association
 
 Odoo LoCo adopta como propios los objetivos de la organización OCA - Odoo Community Association y aspira en algún momento ser reconocada por esta organización como la comunidad local de referencia para Colombia.
