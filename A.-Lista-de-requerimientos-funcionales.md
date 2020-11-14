@@ -14,6 +14,32 @@ Elaborar una lista de requerimientos funcionales puede servir para:
 8. Identificar de manera anticipada el impacto que podrían tener los cambios a realizar en alguno de los módulos de Odoo sobre los demás.
 9. Comunicar de forma clara a los nuevos miembros el trabajo realizado y por realizar.
 
+# Lista de requerimientos funcionales:
+
+La siguiente es una enumeración de requerimientos funcionales realizada con un enfoque global.  La especificación detallada de cada requerimiento se documentará en páginas independientes a las cuales se podrá acceder desde el enlace de cada requerimiento, una vez se encuentre disponible.
+
+## Contabilidad e impuestos:
+
+   * Estados financieros
+   * Facturación electrónica
+   * Retenciones en la fuente y autorretenciones (Renta - ICA)
+   * Declaraciones de impuestos
+   * Certificados tributarios
+   * Información exógena DIAN
+   * Conciliación fiscal
+   * Libros oficiales de contabilidad
+   * XBRL
+
+## Nómina:
+
+   * ​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​Planilla Integrada de Liquidación de Aportes - PILA
+   * Certificado de ingresos y retenciones - Formulario 220
+   * Reglas salariales de uso común
+
+## PoS:
+
+   *
+
 # Adopción de los objetivos de la organización OCA - Odoo Community Association
 
 Odoo LoCo adopta como propios los objetivos de la organización OCA - Odoo Community Association y aspira en algún momento ser reconocada por esta organización como la comunidad local de referencia para Colombia.
@@ -40,25 +66,3 @@ Así mismo, el desarrollo de módulos seguirá las orientaciones de OCA:
 * [OCA Repository Policy](https://github.com/OCA/odoo-community.org/blob/master/website/Contribution/oca_repository_policy.rst)
 
 Como regla general, antes de iniciar el desarrollo de un módulo de localización de odoo para Colombia se debe explorar la tienda de aplicaciones de OCA para identificar módulos existentes que podrían cubrir parcial o totalmente la funcionalidad requerida: [OCA apps](https://odoo-community.org/shop)
-
-# Lista de requerimientos funcionales:
-
-La siguiente es una enumeración de requerimientos funcionales realizada con un enfoque global.  La especificación detallada de cada requerimiento se documentará en páginas independientes a las cuales se podrá acceder desde el enlace de cada requerimiento, una vez se encuentre disponible.
-
-## Contabilidad e impuestos:
-
-   * Estados financieros
-   * Facturación electrónica
-   * Retenciones en la fuente y autorretenciones (Renta - ICA)
-   * Declaraciones de impuestos
-   * Certificados tributarios
-   * Información exógena DIAN
-   * Conciliación fiscal
-   * Libros oficiales de contabilidad
-   * XBRL
-
-## Nómina:
-
-   * ​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​Planilla Integrada de Liquidación de Aportes - PILA
-   * Certificado de ingresos y retenciones - Formulario 220
-   * Reglas salariales de uso común
