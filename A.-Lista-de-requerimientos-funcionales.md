@@ -30,6 +30,7 @@ La siguiente es una enumeración de requerimientos funcionales realizada con un 
    * Conciliación fiscal
    * Libros de contabilidad (oficiales y auxiliares)
    * Caja menor
+   * Actualización automática de tasa de cambio 
    * XBRL
 
 ## Nómina:
