@@ -23,13 +23,14 @@ La siguiente es una enumeración de requerimientos funcionales realizada con un 
    * [A1. Facturación electrónica](https://github.com/odooloco/l10n-colombia/wiki/Facturaci%C3%B3n-Electr%C3%B3nica)
    * Estados financieros
    * Retenciones en la fuente y autorretenciones (Renta - ICA)
+   * Actualización de datos basados en UVT
    * Declaraciones de impuestos
    * Certificados tributarios
    * Información exógena DIAN
    * Conciliación fiscal
    * Libros de contabilidad (oficiales y auxiliares)
+   * Caja menor
    * XBRL
-   * Actualización de datos basados en UVT
 
 ## Nómina:
 
@@ -47,7 +48,7 @@ La siguiente es una enumeración de requerimientos funcionales realizada con un 
 
 ## Inventario:
 
-   *
+   * Kardex
 
 ## Fabricación:
 
