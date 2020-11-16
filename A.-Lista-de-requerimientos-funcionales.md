@@ -29,12 +29,17 @@ La siguiente es una enumeración de requerimientos funcionales realizada con un 
    * Conciliación fiscal
    * Libros de contabilidad (oficiales y auxiliares)
    * XBRL
+   * Actualización de datos basados en UVT
 
 ## Nómina:
 
    * ​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​Planilla Integrada de Liquidación de Aportes - PILA
+   * Novedades en el sistema de seguridad social y aportes parafiscales (afiliación, traslado, retiro, IBC, licencias, etc)
+   * Tarifas de ARL
+   * Actualización de datos basados en SMMLV 
    * Certificado de ingresos y retenciones - Formulario 220
    * Reglas salariales de uso común
+   * Retención en la fuente por rentas de trabajo
 
 ## PoS:
 
@@ -50,11 +55,11 @@ La siguiente es una enumeración de requerimientos funcionales realizada con un 
 
 # Adopción de los objetivos de la organización OCA - Odoo Community Association
 
-Odoo LoCo adopta como propios los objetivos de la organización OCA - Odoo Community Association y aspira en algún momento ser reconocada por esta organización como la comunidad local de referencia para Colombia.
+Odoo LoCo adopta como propios los objetivos de la organización OCA - Odoo Community Association y aspira en algún momento ser reconocida por esta organización como la comunidad local de referencia para Colombia.
 
 Para saber más acerca de OCA visitar su sitio web oficial: [https://odoo-community.org/](https://odoo-community.org/)
 
-OCA, es una organización sin fines de lucro cuya misión es promover el uso generalizado de Odoo y apoyar el desarrollo colaborativo de las características de Odoo.
+OCA es una organización sin fines de lucro cuya misión es promover el uso generalizado de Odoo y apoyar el desarrollo colaborativo de las características de Odoo.
 
 Los objetivos de OCA son:
 
@@ -65,7 +70,7 @@ Los objetivos de OCA son:
 *    Facilitate synergies, collaborations, and fund raising efforts
 *    Actively collaborate on the definition of the roadmaps of new versions of the tool and their implementation
 
-Para ser consistentes con esta línea de trabajo la comunidad Odoo LoCo evaluará la existencia de módulos OCA que satsfagan parcial o totalmente requerimientos funcionales identificados para Colombia y promoverá su uso.  
+Para ser consistentes con esta línea de trabajo la comunidad Odoo LoCo evaluará la existencia de módulos OCA que satisfagan parcial o totalmente requerimientos funcionales identificados para Colombia y promoverá su uso.  
 
 Así mismo, el desarrollo de módulos seguirá las orientaciones de OCA: 
 * [OCA Guidelines](https://github.com/OCA/odoo-community.org/blob/master/website/Contribution/CONTRIBUTING.rst)
