@@ -55,6 +55,24 @@ La siguiente es una enumeración de requerimientos funcionales realizada con un 
 
   *
 
+# Proceso para el desarrollo de módulos de localización:
+
+1. Realizar especificación detallada del requerimiento funcional.
+
+2. Realizar análisis de brechas (GAP) para identificar modelos a modificar, campos nuevos requeridos y procesos a incorporar. Preferiblemente, hacer este análisis para Odoo Community Edition y Enterprise e indicar de manera expresa la versión sobre la que se está haciendo (v14, v13, v12, etc).
+
+3. Buscar en [OCA Shop](https://odoo-community.org/shop) módulos que podrían cubrir parcial o totalmente las funcionalidades requeridas.
+
+4. Describir la arquitectura propuesta para el desarrollo del módulo.
+
+5. Elaborar mockups para prueba de concepto.
+
+6. Crear repositorio.
+
+7. Invitar a colaboradores.
+
+8. Desarrollar.
+
 # Adopción de los objetivos de la organización OCA - Odoo Community Association
 
 Odoo LoCo adopta como propios los objetivos de la organización OCA - Odoo Community Association y aspira en algún momento ser reconocida por esta organización como la comunidad local de referencia para Colombia.
